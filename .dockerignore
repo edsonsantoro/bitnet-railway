@@ -1,0 +1,11 @@
+.git
+models
+checkpoints
+logs
+build
+miniconda
+miniforge
+*.pt
+*.gguf
+*.so
+*.o
